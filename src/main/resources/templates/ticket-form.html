@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<h3> Get Ticket Info </h3>
+	<form th:action="@{get-ticket}">
+	
+	 Enter Ticket Number : <input type = "text" name = "ticketNumber" />
+	
+	<input type = "submit" value = "Get Ticket"/>
+	
+	</form>
+	<hr>
+		name : <p th:text = "${ticket.name}"/>
+		From : <p th:text = "${ticket.from}"/>
+		TO : <p th:text = "${ticket.to}"/>
+		Doj : <p th:text = "${ticket.doj}"/>
+		TicketNumber : <p th:text = "${ticket.ticketNumber}"/>
+		Cost : <p th:text = "${ticket.cost}"/>
+		Status : <p th:text = "${ticket.status}"/>
+		
+</body>
+</html>
